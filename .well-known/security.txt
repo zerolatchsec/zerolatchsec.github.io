@@ -1,0 +1,6 @@
+Contact: mailto:zerolatchsec@proton.me
+Expires: 2027-12-01T00:00:00.000Z
+Encryption: https://zerolatch.dev/pgp.asc
+Preferred-Languages: en
+Canonical: https://zerolatch.dev/.well-known/security.txt
+Policy: https://zerolatch.dev/disclosure-policy

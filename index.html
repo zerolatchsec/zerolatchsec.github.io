@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>zerolatch: cloud security research</title>
+<meta name="description" content="Independent security research on cloud IAM, cross-cloud identity and deployment pipelines across AWS, GCP and Azure.">
+<link rel="canonical" href="https://zerolatch.dev/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="/">zerolatch</a>
+<nav aria-label="Main">
+<a href="/" aria-current="page">Home</a>
+<a href="/research/">Research</a>
+<a href="/disclosure-policy/">Disclosure policy</a>
+</nav>
+</header>
+<main>
+<h1>Cloud security from the builder's side</h1>
+<p class="lede">I'm zerolatch, an independent security researcher. I look at cloud security the way people who build and ship software run into it: the IAM policy that grants more than anyone meant to, the trust between two clouds that nobody wrote down, and the deploy pipeline that quietly holds the keys to production.</p>
+
+<h2>What I work on</h2>
+<ul>
+<li><strong>IAM misconfigurations</strong> in AWS, GCP and Azure, and why they get through code review.</li>
+<li><strong>Cross-cloud identity</strong>: workload identity federation, OIDC trust from CI systems, and the assumptions that break when one cloud trusts another.</li>
+<li><strong>Deployment pipeline mistakes</strong>: overly broad deploy roles, long-lived CI credentials, and secrets that outlive the job that needed them.</li>
+</ul>
+
+<h2>How I work</h2>
+<p>I've built and deployed software end to end on all three major clouds, so I try to write for the people doing that work: real configs, commands you can run, and fixes that fit into an existing deploy process instead of replacing it.</p>
+<p>I test only software and environments I run myself, public data, and authorized bug bounty and disclosure programs. When I find something in a vendor's product, I report it privately first and follow my <a href="/disclosure-policy/">disclosure policy</a>.</p>
+<p>I'll get things wrong sometimes. If you spot a mistake, email me and I'll correct it in public.</p>
+
+<h2>Writing</h2>
+<p>Write-ups, explainers and small tools will go on the <a href="/research/">research page</a>. Nothing is published yet.</p>
+
+<h2>Contact</h2>
+<ul class="links">
+<li>email: <a href="mailto:zerolatchsec@proton.me">zerolatchsec@proton.me</a></li>
+<li>security.txt: <a href="/.well-known/security.txt">/.well-known/security.txt</a></li>
+<li>github: <a rel="me" href="https://github.com/zerolatchsec">github.com/zerolatchsec</a></li>
+<li>x: <a rel="me" href="https://x.com/zerolatchsec">x.com/zerolatchsec</a></li>
+<li>bluesky: <a rel="me" href="https://bsky.app/profile/zerolatch.dev">@zerolatch.dev</a></li>
+<li>reddit: <a rel="me" href="https://www.reddit.com/user/zerolatchsec">u/zerolatchsec</a></li>
+</ul>
+<p class="muted">PGP: <a href="/pgp.asc"><code>1F1C 26F8 AB2D 4542 7001  EB15 1F92 87CB 4118 D287</code></a></p>
+</main>
+<footer>
+zerolatch · <a href="mailto:zerolatchsec@proton.me">zerolatchsec@proton.me</a> · PGP <a href="/pgp.asc"><code>1F1C 26F8 AB2D 4542 7001  EB15 1F92 87CB 4118 D287</code></a> · <a href="/.well-known/security.txt">security.txt</a> · <a href="/disclosure-policy/">disclosure policy</a>
+</footer>
+</body>
+</html>
